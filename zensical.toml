@@ -9,7 +9,8 @@ extra_css = ["stylesheets/notice.css"]
 nav = [
   { "Home" = "index.md" },
   { "Schedule" = "schedule.md" },
-  {"Content" = "content/index.md"}
+  {"Content" = ["content/index.md",
+                "content/glossary.md"]}
 ]
 watch = ["docs/schedule.csv"]
 
